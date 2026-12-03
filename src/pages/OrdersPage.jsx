@@ -1800,7 +1800,7 @@ function OrderInvoicePage({ order, settings }) {
     order.paymentMethod || meta.paymentMethod,
   );
   const sellerName =
-    getSiteName(settings) || settings.companyName || "Holy Gift";
+    getSiteName(settings) || settings.companyName || "Halal Gift";
   const sellerPhone =
     settings.phone || settings.phoneNumber || "+8809639555111";
   const sellerEmail = settings.email || " ";
