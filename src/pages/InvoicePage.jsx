@@ -149,7 +149,7 @@ export default function InvoicePage({
     meta.customerAddress ||
     [order.customerArea, order.customerDistrict].filter(Boolean).join(", ");
   const sellerName =
-    getSiteName(settings) || settings.companyName || "Holy Gift";
+    getSiteName(settings) || settings.companyName || "Halal Gift";
   const sellerPhone =
     settings.phone || settings.phoneNumber || "+8809639555111";
   const sellerEmail = settings.email || " ";

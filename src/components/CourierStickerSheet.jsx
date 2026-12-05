@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom';
 import JsBarcode from 'jsbarcode';
 import { codAmount } from '../utils/codAmount';
 
-const STORE = { name: 'HOLY GIFT 4', hub: 'Central Inbound', contact: '09639279033' };
+const STORE = { name: 'Halal Gift 4', hub: 'Central Inbound', contact: '09639279033' };
 
 // 75×50mm thermal courier stickers. Each sticker:
 // { key, courier, consignment, name, phone, cod (number | null), reference, lines: string[], warning }

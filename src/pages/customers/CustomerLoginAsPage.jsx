@@ -212,7 +212,7 @@ export default function CustomerLoginAsPage({ customer, onBack }) {
             >
               <span style={{ fontFamily: "serif", fontSize: 20 }}>وجيه</span>
             </div>
-            <span className="text-white font-bold">Holy Gift</span>
+            <span className="text-white font-bold">Halal Gift</span>
           </div>
 
           {/* Useful Links */}
@@ -276,7 +276,7 @@ export default function CustomerLoginAsPage({ customer, onBack }) {
         </div>
         <div className="border-t border-gray-800 text-center py-2">
           <p className="text-xs text-gray-500">
-            © Holy Gift<span className="text-blue-400">DigitalEver</span>
+            © Halal Gift<span className="text-blue-400">DigitalEver</span>
           </p>
         </div>
       </footer>
