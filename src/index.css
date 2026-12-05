@@ -9,7 +9,7 @@
 body {
   margin: 0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #F5F5F5;
+  background: #F4F7F5;
 }
 
 #root {
@@ -24,10 +24,10 @@ body {
   width: 4px;
 }
 ::-webkit-scrollbar-track {
-  background: #111111;
+  background: #0a4124;
 }
 ::-webkit-scrollbar-thumb {
-  background: #737373;
+  background: #3fa66b;
   border-radius: 2px;
 }
 

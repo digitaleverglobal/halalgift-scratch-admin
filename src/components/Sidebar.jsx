@@ -398,12 +398,12 @@ export default function Sidebar({ activePage, onNavigate, activeOrderStatus, onO
       className={`fixed inset-y-0 left-0 z-40 flex w-56 min-h-screen flex-shrink-0 flex-col overflow-y-auto transition-transform duration-200 md:static md:z-auto md:translate-x-0 ${
         mobileOpen ? 'translate-x-0' : '-translate-x-full'
       }`}
-      style={{ background: 'linear-gradient(180deg, #000000 0%, #111111 52%, #262626 100%)' }}
+      style={{ background: 'linear-gradient(180deg, #042414 0%, #0a4124 52%, #0c4f2a 100%)' }}
     >
       {/* Logo */}
       <div className="flex items-center gap-2 px-4 py-4 border-b border-blue-800/70 flex-shrink-0">
         {currentLogo && (
-          <div className="w-10 h-10 rounded-full flex items-center justify-center bg-white shadow-sm ring-2 ring-orange-300/80">
+          <div className="w-10 h-10 rounded-full flex items-center justify-center bg-white shadow-sm ring-2 ring-green-300/80">
             <img src={currentLogo} alt={siteName || 'Logo'} className="h-9 w-9 rounded-full object-cover" />
           </div>
         )}
@@ -785,18 +785,18 @@ function ExpandableItem({ icon: Icon, label, isOpen, isActive, badge, onClick, c
         }`}
       >
         <div className="flex items-center gap-3">
-          <Icon size={16} className={isActive ? 'text-orange-200' : 'text-blue-200 group-hover:text-orange-200'} />
+          <Icon size={16} className={isActive ? 'text-white' : 'text-blue-200 group-hover:text-white'} />
           <span className="text-sm font-medium">{label}</span>
         </div>
         <div className="flex items-center gap-1">
           {badge !== undefined && (
-            <span className="bg-orange-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">{badge}</span>
+            <span className="bg-blue-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">{badge}</span>
           )}
           {isOpen ? <ChevronDown size={13} className="opacity-60" /> : <ChevronRight size={13} className="opacity-60" />}
         </div>
       </div>
       {isOpen && (
-        <div className="bg-blue-950/35 border-l-2 border-orange-400 ml-4">
+        <div className="bg-blue-950/35 border-l-2 border-blue-300 ml-4">
           {children}
         </div>
       )}
@@ -834,7 +834,7 @@ function SidebarItem({ icon: Icon, label, active, hasChild, onClick }) {
       }`}
     >
       <div className="flex items-center gap-3">
-        <Icon size={16} className={active ? 'text-orange-200' : 'text-blue-200 group-hover:text-orange-200'} />
+        <Icon size={16} className={active ? 'text-white' : 'text-blue-200 group-hover:text-white'} />
         <span className="text-sm font-medium">{label}</span>
       </div>
       {hasChild && <ChevronRight size={14} className="opacity-60" />}

@@ -7,15 +7,15 @@ export default defineConfig({
   server: {
     proxy: {
       "/api/v1": {
-        target: "http://localhost:5000",
+        target: "https://apiscratch.halalgiftbd.com",
         changeOrigin: true,
       },
       "/images": {
-        target: "http://localhost:5000",
+        target: "https://apiscratch.halalgiftbd.com",
         changeOrigin: true,
       },
       "/socket.io": {
-        target: "http://localhost:5000",
+        target: "https://apiscratch.halalgiftbd.com",
         ws: true,
         changeOrigin: true,
       },

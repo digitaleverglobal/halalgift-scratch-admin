@@ -8,25 +8,25 @@ export default function StatCards({ summary = {}, loading }) {
       label: 'Sales Amount',
       value: loading ? '—' : `৳ ${fmt(summary.totalSales)}`,
       icon: Clock,
-      gradient: 'linear-gradient(135deg, #111111, #3F3F3F)',
+      gradient: 'linear-gradient(135deg, #0c4f2a, #107a3e)',
     },
     {
       label: 'Total Order',
       value: loading ? '—' : fmt(summary.totalOrders),
       icon: ShoppingCart,
-      gradient: 'linear-gradient(135deg, #1F1F1F, #737373)',
+      gradient: 'linear-gradient(135deg, #107a3e, #3fa66b)',
     },
     {
       label: 'Total Visitors',
       value: loading ? '—' : fmt(summary.totalVisitors),
       icon: Users,
-      gradient: 'linear-gradient(135deg, #262626, #525252)',
+      gradient: 'linear-gradient(135deg, #0a4124, #1a8c4c)',
     },
     {
       label: 'Total Customers',
       value: loading ? '—' : fmt(summary.totalCustomers),
       icon: UserCheck,
-      gradient: 'linear-gradient(135deg, #171717, #404040)',
+      gradient: 'linear-gradient(135deg, #1d1d1b, #404040)',
     },
   ];
 

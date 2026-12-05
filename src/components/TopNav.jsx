@@ -334,7 +334,7 @@ export default function TopNav({
 
         <div className="flex min-w-0 items-center gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
           <NavBtn
-            color="bg-[#404040]"
+            color="bg-[#107a3e]"
             label="Visit Site"
             onClick={() =>
               window.open(SITE_URL, "_blank", "noopener,noreferrer")
@@ -343,34 +343,34 @@ export default function TopNav({
           {/* Shortcuts show only when the role can open the page behind them. */}
           {hasPermission(permissionSet, "landing_page") && (
             <NavBtn
-              color="bg-[#111111]"
+              color="bg-[#0c4f2a]"
               label="Landing Page"
               onClick={() => onQuickNavigate?.("landing")}
             />
           )}
           {hasPermission(permissionSet, "marketing_tools.visitor_reports") && (
             <NavBtn
-              color="bg-[#1F1F1F]"
+              color="bg-[#1a8c4c]"
               label="Visitors"
               onClick={() => onQuickNavigate?.("visitors")}
             />
           )}
           {hasPermission(permissionSet, "orders") && (
             <NavBtn
-              color="bg-[#3F3F3F]"
+              color="bg-[#0d6333]"
               label="POS"
               onClick={() => onQuickNavigate?.("pos")}
             />
           )}
           {hasPermission(permissionSet, "expense") && (
             <NavBtn
-              color="bg-[#404040]"
+              color="bg-[#107a3e]"
               label="Expense"
               onClick={() => onQuickNavigate?.("expense")}
             />
           )}
           <NavBtn
-            color="bg-[#3F3F3F]"
+            color="bg-[#0d6333]"
             label="Full Tutorial"
             onClick={() =>
               TUTORIAL_URL
@@ -534,7 +534,7 @@ export default function TopNav({
             onClick={() => setDropdownOpen((v) => !v)}
             className="flex items-center gap-2 pl-1 pr-2 py-1 rounded-lg hover:bg-gray-100 transition"
           >
-            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#111111] via-[#404040] to-[#737373] flex items-center justify-center shrink-0">
+            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#0a4124] via-[#107a3e] to-[#3fa66b] flex items-center justify-center shrink-0">
               {user?.image ? (
                 <img
                   src={assetUrl(user.image)}

@@ -851,7 +851,7 @@ export default function OrdersPage({
         <div className="bg-white rounded-xl shadow overflow-hidden">
           <div
             className="px-4 py-3 border-b border-gray-100 flex items-center justify-between"
-            style={{ background: "linear-gradient(90deg, #111111, #3F3F3F)" }}
+            style={{ background: "linear-gradient(90deg, #0c4f2a, #107a3e)" }}
           >
             <span className="text-white font-semibold text-sm">
               {statusMaps.labels[currentStatus] || "All Order"} (

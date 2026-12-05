@@ -34,9 +34,9 @@ export default function SalesChart({ salesChart = [], loading }) {
             <Line
               type="monotone"
               dataKey="sales"
-              stroke="#404040"
+              stroke="#107a3e"
               strokeWidth={2}
-              dot={{ r: 2, fill: '#404040' }}
+              dot={{ r: 2, fill: '#107a3e' }}
               activeDot={{ r: 5 }}
             />
           </LineChart>
